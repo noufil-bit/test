@@ -30,7 +30,8 @@ pipeline{
                 bat 'terraform apply -auto-approve'
             }
         }
-        }
+    }
+}
         post{
             always{
                 echo "========always========"
@@ -43,4 +44,3 @@ pipeline{
             }
         }
     }
-}
